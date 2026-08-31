@@ -1,0 +1,531 @@
+{
+  "timestamp": "2026-08-31T15:20:35.399087",
+  "retraining_triggered": true,
+  "trigger_reasons": [
+    "Prediction PSI 0.2684 is greater than threshold 0.20"
+  ],
+  "thresholds": {
+    "prediction_psi": 0.2,
+    "drift_share": 0.3
+  },
+  "monitoring_summary": {
+    "feature_drift": {
+      "metrics": [
+        {
+          "id": "15e89f895b482f9b84ba7274ed18a106",
+          "metric_name": "DriftedColumnsCount(drift_share=0.5)",
+          "config": {
+            "type": "evidently:metric_v2:DriftedColumnsCount",
+            "drift_share": 0.5
+          },
+          "value": {
+            "count": 6.0,
+            "share": 0.15384615384615385
+          }
+        },
+        {
+          "id": "a7252597ecb5a54cffc292fccd627131",
+          "metric_name": "ValueDrift(column=age_midpoint,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "age_midpoint",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.6151963214116974
+        },
+        {
+          "id": "898cc6de1df5701d87044bbd267d4bf2",
+          "metric_name": "ValueDrift(column=discharge_disposition_id,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "discharge_disposition_id",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.011782315474630089
+        },
+        {
+          "id": "6be13de6cf3a22130910a7a4df24114e",
+          "metric_name": "ValueDrift(column=num_lab_procedures,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "num_lab_procedures",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.016060198387413023
+        },
+        {
+          "id": "11c9d9b52e494ee03072fcbfb7f26b17",
+          "metric_name": "ValueDrift(column=num_medications,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "num_medications",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.4534301306374149
+        },
+        {
+          "id": "60e1de5191fd6823a1049c530154653a",
+          "metric_name": "ValueDrift(column=number_diagnoses,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "number_diagnoses",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.010043289546779494
+        },
+        {
+          "id": "28a1e5c2ede73aa874e02b0672af1dec",
+          "metric_name": "ValueDrift(column=number_outpatient,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "number_outpatient",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.01468996060640264
+        },
+        {
+          "id": "b51a7f52e7598d7e115a8d0b25a1a5a2",
+          "metric_name": "ValueDrift(column=service_utilization,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "service_utilization",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.3684264967090087
+        },
+        {
+          "id": "9a5ea1f9f373117f2023f2bf018a3fbd",
+          "metric_name": "ValueDrift(column=time_in_hospital,method=Wasserstein distance (normed),threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "time_in_hospital",
+            "method": "Wasserstein distance (normed)",
+            "threshold": 0.1
+          },
+          "value": 0.657977624236178
+        },
+        {
+          "id": "f7b26d8c609238cd182e0d18a4465988",
+          "metric_name": "ValueDrift(column=A1Cresult,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "A1Cresult",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.010449996056186827
+        },
+        {
+          "id": "1c083f79dcf18c10899de4574bd0ffc8",
+          "metric_name": "ValueDrift(column=acarbose,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "acarbose",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.0006620989987972288
+        },
+        {
+          "id": "7bf3f14b3c86d814940d68593970dee2",
+          "metric_name": "ValueDrift(column=admission_source_id,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "admission_source_id",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.023765036903973507
+        },
+        {
+          "id": "1b78b200d0f95eeff6ae6def6be88007",
+          "metric_name": "ValueDrift(column=admission_type_id,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "admission_type_id",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.012012397686099298
+        },
+        {
+          "id": "9018f95096d7e2ac17b7cf27e74a9247",
+          "metric_name": "ValueDrift(column=change,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "change",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.005660907461603294
+        },
+        {
+          "id": "3d9177c91b1529e94799b96393c8dce9",
+          "metric_name": "ValueDrift(column=chlorpropamide,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "chlorpropamide",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.007879506289185451
+        },
+        {
+          "id": "1614611aebfe7444da27ee6e715b8154",
+          "metric_name": "ValueDrift(column=diabetesMed,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "diabetesMed",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.006084846122069272
+        },
+        {
+          "id": "e40717ec1a58b1a97cf497e5c743d0c3",
+          "metric_name": "ValueDrift(column=diag_1_group,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "diag_1_group",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.3079843330105875
+        },
+        {
+          "id": "4b30a65fa31a90d2b60a408940ae2736",
+          "metric_name": "ValueDrift(column=diag_2_group,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "diag_2_group",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.010286722738042207
+        },
+        {
+          "id": "6d7d1e8fc1d5a0304ff8a2619ce2ca75",
+          "metric_name": "ValueDrift(column=diag_3_group,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "diag_3_group",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.0054945950627915
+        },
+        {
+          "id": "26425e6033477c9b119bf6af4e90d5b5",
+          "metric_name": "ValueDrift(column=gender,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "gender",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.006077435796670172
+        },
+        {
+          "id": "5102ce8a6f9966f205f493ade2fb8084",
+          "metric_name": "ValueDrift(column=glimepiride,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "glimepiride",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.011515128970137995
+        },
+        {
+          "id": "fcae27efb3528eb4ff5274418fb78065",
+          "metric_name": "ValueDrift(column=glipizide,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "glipizide",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.009122991554197563
+        },
+        {
+          "id": "5fe726fff3556ef1108332b262bdbd18",
+          "metric_name": "ValueDrift(column=glipizide-metformin,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "glipizide-metformin",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.0032955981608586353
+        },
+        {
+          "id": "d775b080a7b0b06ce1edad16898a8759",
+          "metric_name": "ValueDrift(column=glyburide,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "glyburide",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.008703393132514326
+        },
+        {
+          "id": "390d90b5bf5d143df5f375757f6b0621",
+          "metric_name": "ValueDrift(column=glyburide-metformin,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "glyburide-metformin",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.01288034414143334
+        },
+        {
+          "id": "e59f1f204b1d1e75bcf449f844d25e80",
+          "metric_name": "ValueDrift(column=insulin,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "insulin",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.014177420149341776
+        },
+        {
+          "id": "b6415b04c58ef27e14b25a9e6f77a4f8",
+          "metric_name": "ValueDrift(column=max_glu_serum,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "max_glu_serum",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.014161038818785275
+        },
+        {
+          "id": "4bb70f070df503dbdbdd82219afbd0f0",
+          "metric_name": "ValueDrift(column=medical_specialty,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "medical_specialty",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.019203843205115825
+        },
+        {
+          "id": "d60135b0c36f7088dbabb9463aebf9db",
+          "metric_name": "ValueDrift(column=metformin,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "metformin",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.009057860794684831
+        },
+        {
+          "id": "c0c7abb17d086e9fb5a3c71beeff1ec0",
+          "metric_name": "ValueDrift(column=miglitol,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "miglitol",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.009637349333492622
+        },
+        {
+          "id": "037bd3b20e64a7a6ae3ac795b79b93ee",
+          "metric_name": "ValueDrift(column=nateglinide,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "nateglinide",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.010618882266367742
+        },
+        {
+          "id": "733e3c251c1fec839454fbdd21a4f6ce",
+          "metric_name": "ValueDrift(column=num_med_changes,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "num_med_changes",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.013472463603355606
+        },
+        {
+          "id": "4c66fcf3bc3fac07c1849bf5f32083d3",
+          "metric_name": "ValueDrift(column=num_procedures,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "num_procedures",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.014555825893589863
+        },
+        {
+          "id": "387d4fb04bc2272d6d4fee217020a631",
+          "metric_name": "ValueDrift(column=number_emergency,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "number_emergency",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.014718050883728736
+        },
+        {
+          "id": "ac6762e19638ad19757b754e4e5bb057",
+          "metric_name": "ValueDrift(column=number_inpatient,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "number_inpatient",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.34237484236925475
+        },
+        {
+          "id": "0ea7bec15e24c0094a36343f1a0ea722",
+          "metric_name": "ValueDrift(column=pioglitazone,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "pioglitazone",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.011981736626812293
+        },
+        {
+          "id": "5640421de22a5b374a51973d00574bcf",
+          "metric_name": "ValueDrift(column=race,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "race",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.007708102048809146
+        },
+        {
+          "id": "36a67a18ed5fafc8153b3432cfbd47d2",
+          "metric_name": "ValueDrift(column=repaglinide,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "repaglinide",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.007016948481632073
+        },
+        {
+          "id": "5b5ecc6175b516b81e14591c4589cae0",
+          "metric_name": "ValueDrift(column=rosiglitazone,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "rosiglitazone",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.0040003817117470995
+        },
+        {
+          "id": "0121601d75606a9b99e98673b5522025",
+          "metric_name": "ValueDrift(column=tolazamide,method=Jensen-Shannon distance,threshold=0.1)",
+          "config": {
+            "type": "evidently:metric_v2:ValueDrift",
+            "column": "tolazamide",
+            "method": "Jensen-Shannon distance",
+            "threshold": 0.1
+          },
+          "value": 0.0035366136527850054
+        }
+      ],
+      "tests": []
+    },
+    "prediction_psi": 0.2684,
+    "prediction_drift_detected": true,
+    "reference_prediction_mean": 0.4687,
+    "current_prediction_mean": 0.5288
+  },
+  "production_model": {
+    "exists": true,
+    "version": "6",
+    "source": "MLflow production alias",
+    "metrics": {
+      "roc_auc": 0.6436,
+      "pr_auc": 0.1666,
+      "f1": 0.2179,
+      "recall": 0.5179,
+      "precision": 0.1379,
+      "accuracy": 0.6665
+    }
+  },
+  "candidate_model": {
+    "best_model": "Logistic Regression",
+    "validation_metrics": {
+      "roc_auc": 0.6534,
+      "pr_auc": 0.1687,
+      "f1": 0.2287,
+      "recall": 0.5418,
+      "precision": 0.1449,
+      "accuracy": 0.6722
+    },
+    "test_metrics": {
+      "roc_auc": 0.6436,
+      "pr_auc": 0.1666,
+      "f1": 0.2179,
+      "recall": 0.5179,
+      "precision": 0.1379,
+      "accuracy": 0.6665
+    },
+    "candidate_run_id": "fd6e745dfa95457fbba594e741578afc",
+    "candidate_model_version": "7",
+    "promoted": false,
+    "selection_metric": "roc_auc"
+  },
+  "comparison": {
+    "selection_metric": "roc_auc",
+    "production": {
+      "roc_auc": 0.6436,
+      "pr_auc": 0.1666,
+      "f1": 0.2179,
+      "recall": 0.5179,
+      "precision": 0.1379,
+      "accuracy": 0.6665
+    },
+    "candidate": {
+      "roc_auc": 0.6436,
+      "pr_auc": 0.1666,
+      "f1": 0.2179,
+      "recall": 0.5179,
+      "precision": 0.1379,
+      "accuracy": 0.6665
+    },
+    "candidate_better": true,
+    "reasons": [
+      "Candidate meets ROC-AUC promotion requirement",
+      "Candidate meets recall guardrail"
+    ],
+    "roc_auc_difference": 0.0,
+    "recall_difference": 0.0
+  },
+  "promotion_decision": {
+    "promoted": true,
+    "production_version_before": "6",
+    "production_version_after": "7",
+    "reason": "Candidate passed candidate-versus-production comparison"
+  }
+}

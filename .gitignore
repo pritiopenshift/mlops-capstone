@@ -15,9 +15,6 @@ __pycache__/
 mlruns/
 mlflow.db
 
-# Generated model artifacts
-artifacts/
-*.pkl
 
 # Environment and secrets
 .env
